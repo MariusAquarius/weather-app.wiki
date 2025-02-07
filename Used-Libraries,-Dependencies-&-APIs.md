@@ -13,6 +13,7 @@ Redux Toolkit is a set of tools to simplify the usage of Redux state development
 
 ## [Vite](https://vite.dev/)
 <img src="https://vite.dev/logo.svg" width="50">
+
 Vite is a modern build tool featuring hot module reloading that outperforms traditional bundlers. It offers a fast development server and build process.
 
 ## [React Router](https://reactrouter.com/en/main)
