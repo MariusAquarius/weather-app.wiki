@@ -11,6 +11,10 @@ Redux introduces a global state management as an alternative to React's componen
 #### [Redux Toolkit & Queries](https://redux-toolkit.js.org/rtk-query/overview)
 Redux Toolkit is a set of tools to simplify the usage of Redux state development. It is often used in combination with RTK Query which allows the application to smartly cache data that was fetched from an API. The data from the response can then easily be fed to the applications Redux state.
 
+## [Vite](https://vite.dev/)
+<img src="https://vite.dev/logo.svg" width="50">
+Vite is a modern build tool featuring hot module reloading that outperforms traditional bundlers. It offers a fast development server and build process.
+
 ## [React Router](https://reactrouter.com/en/main)
 <img src="https://reactrouter.com/_brand/React%20Router%20Brand%20Assets/React%20Router%20Logo/Dark.svg" width="50">
 
